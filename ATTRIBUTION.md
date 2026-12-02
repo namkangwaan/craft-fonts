@@ -14,6 +14,8 @@ upstream sources (checked by `craft-fonts-tests`, which verifies each SHA-256 in
 | `fonts/noto-sans-arabic/NotoSansArabic.ttf` | Noto Sans Arabic (variable) | The Noto Project Authors | [google/fonts@7085eb8](https://github.com/google/fonts/tree/7085eb89a950e85db5b166b7a58d414544b4140c/ofl/notosansarabic) | OFL-1.1 (`fonts/noto-sans-arabic/OFL.txt`) |
 | `fonts/noto-sans-thai/NotoSansThai.ttf` | Noto Sans Thai (variable) | The Noto Project Authors | [google/fonts@8b0a1d0](https://github.com/google/fonts/tree/8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5/ofl/notosansthai) | OFL-1.1 (`fonts/noto-sans-thai/OFL.txt`) |
 | `fonts/sarabun/Sarabun-Regular.ttf` | Sarabun Regular | The Sarabun Project Authors (Cadson Demak) | [cadsondemak/Sarabun](https://github.com/cadsondemak/Sarabun) | OFL-1.1 (`fonts/sarabun/OFL.txt`) |
+| `fonts/sarabun/Sarabun-Medium.ttf` | Sarabun Medium | The Sarabun Project Authors (Cadson Demak) | [google/fonts@7d82a06](https://github.com/google/fonts/tree/7d82a06388d70ec34312df7e7cede76ba8bbf7b5/ofl/sarabun) | OFL-1.1 (`fonts/sarabun/OFL.txt`) |
+| `fonts/sarabun/Sarabun-SemiBold.ttf` | Sarabun SemiBold | The Sarabun Project Authors (Cadson Demak) | [google/fonts@7d82a06](https://github.com/google/fonts/tree/7d82a06388d70ec34312df7e7cede76ba8bbf7b5/ofl/sarabun) | OFL-1.1 (`fonts/sarabun/OFL.txt`) |
 
 The OFL allows these fonts to be bundled, embedded and redistributed with software, provided the
 licence text travels with them and the fonts are not sold on their own. "Shippori Mincho",
